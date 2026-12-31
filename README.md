@@ -21,7 +21,7 @@ The following models are reported to work with this script:
 
 ### Dependencies ###
 
-To run, please install the python libraries `pyserial` and `bitarray` (try with `pip install pyserial bitarray`).
+This script requires Python 3. To run, please install the python libraries `pyserial` and `bitarray` (try with `pip3 install pyserial bitarray`).
 
 Note: Using in Mac OS X? Check [here](http://stackoverflow.com/questions/22313407/clang-error-unknown-argument-mno-fused-madd-python-package-installation-fa) if you're having trouble building bitarray.
 
